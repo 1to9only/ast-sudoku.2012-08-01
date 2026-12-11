@@ -4,7 +4,7 @@ http=//www-research-att-com/sw/download/
 
 The link has been dead since 2013. (2)
 
-The source was reposted by rjamil at http=//forum-enjoysudoku-com/ (3)
+The source was reposted by rjamil at http=//forum-enjoy<!>sudoku-com/ (3)
 
 This is the source code.
 
@@ -13,9 +13,9 @@ File: lib/package/ast-sudoku.req (0 bytes) has been left out.
 Enjoy!
 
 Reference Links:<br>
-(1) http://forum.enjoysudoku.com/gsf-s-sudoku-solver-t30415.html#p214474<br>
-(2) http://forum.enjoysudoku.com/patterns-game-t6290-24960.html#p230291<br>
-(3) http://forum.enjoysudoku.com/gsf-s-software-t6284.html#p249786
+(1) https://forum.sudoked.com/gsf-s-sudoku-solver-t30415.html#p214474<br>
+(2) https://forum.sudoked.com/patterns-game-t6290-24960.html#p230291<br>
+(3) https://forum.sudoked.com/gsf-s-software-t6284.html#p249786
 
 Note: [Edited 21/02/2024] <br>
 gsf's binaries for Windows and Linux can be downloaded at:<br>
